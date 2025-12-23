@@ -1,0 +1,36 @@
+1. Install NVM
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+
+2. Activate NVM
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+3. Install Node.js (LTS)
+
+nvm install --lts
+nvm use --lts
+
+4. Verify installation
+node -v
+npm -v
+
+5. Create a Next.js app
+npx create-next-app@latest webapp
+cd webapp
+
+6. install required libraries
+npm install recharts lucide-react
+
+7. Install & initialize shadcn/ui
+npx shadcn@latest init
+npx shadcn@latest add card tabs
+
+8. Add the dashboard component in app/page.tsx
+
+9. Run the app
+npm run dev
+http://localhost:3000
+
+
+10. 
+
